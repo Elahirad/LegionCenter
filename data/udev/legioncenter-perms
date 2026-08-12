@@ -1,0 +1,10 @@
+#!/bin/sh
+# LegionCenter permissions helper, invoked from udev RUN.
+# Sets group ownership + group-write on each sysfs attribute passed as an
+# argument. Missing paths are skipped silently (device-dependent).
+GROUP=legioncenter
+for f in "$@"; do
+    [ -e "$f" ] || continue
+    chgrp "$GROUP" "$f" 2>/dev/null || true
+    chmod g+w "$f" 2>/dev/null || true
+done

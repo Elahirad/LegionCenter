@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="690" viewBox="0 0 1140 690" role="img" aria-label="LegionCenter interface preview: Power, Keyboard and System pages">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1c1f"/><stop offset="1" stop-color="#0f1012"/></linearGradient></defs>
+<rect width="1140" height="690" fill="url(#bg)"/>
+<text x="30" y="34" font-family="Cantarell, Inter, sans-serif" font-size="17" font-weight="800" fill="#ffffff" text-anchor="start">LegionCenter</text>
+<text x="160" y="34" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffff70" text-anchor="start">—  Lenovo Legion control center for Linux</text>
+<g transform="translate(30,54)">
+<rect width="340" height="600" rx="16" fill="#1e1f23" stroke="#000000" stroke-opacity="0.45"/>
+<path d="M0 16 A16 16 0 0 1 16 0 H324 A16 16 0 0 1 340 16 V48 H0 Z" fill="#26272b"/>
+<line x1="0" y1="48" x2="340" y2="48" stroke="#000000" stroke-opacity="0.3"/>
+<text x="58" y="30" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="700" fill="#ffffffe6" text-anchor="middle">Power</text>
+<rect x="41.5" y="40" width="33.0" height="3" rx="1.5" fill="#3584e4"/>
+<text x="170" y="30" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="400" fill="#ffffff70" text-anchor="middle">Keyboard</text>
+<text x="285" y="30" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="400" fill="#ffffff70" text-anchor="middle">System</text>
+<text x="18" y="72" font-family="Cantarell, Inter, sans-serif" font-size="10" font-weight="700" fill="#ffffff55" text-anchor="start" letter-spacing="0.8">PERFORMANCE MODE</text>
+<rect x="18" y="80" width="304" height="46" rx="12" fill="#2b2c31"/>
+<text x="34" y="108" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Profile</text>
+<text x="306" y="108" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="400" fill="#ffffffb0" text-anchor="end">Performance  ▾</text>
+<text x="18" y="148" font-family="Cantarell, Inter, sans-serif" font-size="10" font-weight="700" fill="#ffffff55" text-anchor="start" letter-spacing="0.8">BATTERY</text>
+<rect x="18" y="156" width="304" height="92" rx="12" fill="#2b2c31"/>
+<text x="34" y="176" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Battery conservation mode</text>
+<text x="34" y="190" font-family="Cantarell, Inter, sans-serif" font-size="10.5" font-weight="400" fill="#ffffff70" text-anchor="start">Caps charging at ~60%</text>
+<g transform="translate(268,167)"><rect width="40" height="24" rx="12" fill="#3584e4"/><circle cx="28" cy="12" r="9" fill="#ffffff"/></g>
+<line x1="32" y1="202" x2="308" y2="202" stroke="#ffffff14"/>
+<text x="34" y="222" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Charge</text>
+<text x="34" y="236" font-family="Cantarell, Inter, sans-serif" font-size="10.5" font-weight="400" fill="#ffffff70" text-anchor="start">72%  ·  Not charging</text>
+<text x="18" y="270" font-family="Cantarell, Inter, sans-serif" font-size="10" font-weight="700" fill="#ffffff55" text-anchor="start" letter-spacing="0.8">FAN</text>
+<rect x="18" y="278" width="304" height="46" rx="12" fill="#2b2c31"/>
+<text x="34" y="306" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Fan mode</text>
+<text x="306" y="306" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="400" fill="#ffffffb0" text-anchor="end">Auto / Normal  ▾</text>
+</g>
+<g transform="translate(400,54)">
+<rect width="340" height="600" rx="16" fill="#1e1f23" stroke="#000000" stroke-opacity="0.45"/>
+<path d="M0 16 A16 16 0 0 1 16 0 H324 A16 16 0 0 1 340 16 V48 H0 Z" fill="#26272b"/>
+<line x1="0" y1="48" x2="340" y2="48" stroke="#000000" stroke-opacity="0.3"/>
+<text x="58" y="30" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="400" fill="#ffffff70" text-anchor="middle">Power</text>
+<text x="170" y="30" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="700" fill="#ffffffe6" text-anchor="middle">Keyboard</text>
+<rect x="143.6" y="40" width="52.8" height="3" rx="1.5" fill="#3584e4"/>
+<text x="285" y="30" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="400" fill="#ffffff70" text-anchor="middle">System</text>
+<text x="18" y="72" font-family="Cantarell, Inter, sans-serif" font-size="10" font-weight="700" fill="#ffffff55" text-anchor="start" letter-spacing="0.8">LIGHTING</text>
+<rect x="18" y="80" width="304" height="138" rx="12" fill="#2b2c31"/>
+<text x="34" y="108" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Effect</text>
+<text x="306" y="108" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="400" fill="#ffffffb0" text-anchor="end">Static  ▾</text>
+<line x1="32" y1="126" x2="308" y2="126" stroke="#ffffff14"/>
+<text x="34" y="154" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Brightness</text>
+<text x="306" y="154" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="400" fill="#ffffffb0" text-anchor="end">High  ▾</text>
+<line x1="32" y1="172" x2="308" y2="172" stroke="#ffffff14"/>
+<text x="34" y="200" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Speed</text>
+<text x="306" y="200" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="400" fill="#ffffffb0" text-anchor="end">1  ▾</text>
+<text x="18" y="240" font-family="Cantarell, Inter, sans-serif" font-size="10" font-weight="700" fill="#ffffff55" text-anchor="start" letter-spacing="0.8">ZONE COLORS</text>
+<rect x="18" y="248" width="304" height="230" rx="12" fill="#2b2c31"/>
+<text x="34" y="276" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Link all zones</text>
+<g transform="translate(268,259)"><rect width="40" height="24" rx="12" fill="#55565c"/><circle cx="12" cy="12" r="9" fill="#ffffff"/></g>
+<line x1="32" y1="294" x2="308" y2="294" stroke="#ffffff14"/>
+<text x="34" y="322" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Zone 1 (left)</text>
+<rect x="280" y="308" width="28" height="18" rx="5" fill="#ff3b3b"/>
+<line x1="32" y1="340" x2="308" y2="340" stroke="#ffffff14"/>
+<text x="34" y="368" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Zone 2</text>
+<rect x="280" y="354" width="28" height="18" rx="5" fill="#37d67a"/>
+<line x1="32" y1="386" x2="308" y2="386" stroke="#ffffff14"/>
+<text x="34" y="414" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Zone 3</text>
+<rect x="280" y="400" width="28" height="18" rx="5" fill="#2f88ff"/>
+<line x1="32" y1="432" x2="308" y2="432" stroke="#ffffff14"/>
+<text x="34" y="460" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Zone 4 (right)</text>
+<rect x="280" y="446" width="28" height="18" rx="5" fill="#f5c518"/>
+<rect x="55.0" y="504" width="108" height="34" rx="17" fill="#3584e4"/>
+<text x="109.0" y="526" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Apply</text>
+<rect x="177.0" y="504" width="108" height="34" rx="17" fill="#ffffff1a"/>
+<text x="231.0" y="526" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="middle">Turn off</text>
+</g>
+<g transform="translate(770,54)">
+<rect width="340" height="600" rx="16" fill="#1e1f23" stroke="#000000" stroke-opacity="0.45"/>
+<path d="M0 16 A16 16 0 0 1 16 0 H324 A16 16 0 0 1 340 16 V48 H0 Z" fill="#26272b"/>
+<line x1="0" y1="48" x2="340" y2="48" stroke="#000000" stroke-opacity="0.3"/>
+<text x="58" y="30" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="400" fill="#ffffff70" text-anchor="middle">Power</text>
+<text x="170" y="30" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="400" fill="#ffffff70" text-anchor="middle">Keyboard</text>
+<text x="285" y="30" font-family="Cantarell, Inter, sans-serif" font-size="12" font-weight="700" fill="#ffffffe6" text-anchor="middle">System</text>
+<rect x="265.2" y="40" width="39.599999999999994" height="3" rx="1.5" fill="#3584e4"/>
+<text x="18" y="72" font-family="Cantarell, Inter, sans-serif" font-size="10" font-weight="700" fill="#ffffff55" text-anchor="start" letter-spacing="0.8">KEYBOARD AND PORTS</text>
+<rect x="18" y="80" width="304" height="184" rx="12" fill="#2b2c31"/>
+<text x="34" y="108" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Fn lock</text>
+<g transform="translate(268,91)"><rect width="40" height="24" rx="12" fill="#3584e4"/><circle cx="28" cy="12" r="9" fill="#ffffff"/></g>
+<line x1="32" y1="126" x2="308" y2="126" stroke="#ffffff14"/>
+<text x="34" y="154" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Always-on USB charging</text>
+<g transform="translate(268,137)"><rect width="40" height="24" rx="12" fill="#55565c"/><circle cx="12" cy="12" r="9" fill="#ffffff"/></g>
+<line x1="32" y1="172" x2="308" y2="172" stroke="#ffffff14"/>
+<text x="34" y="200" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Camera power</text>
+<g transform="translate(268,183)"><rect width="40" height="24" rx="12" fill="#3584e4"/><circle cx="28" cy="12" r="9" fill="#ffffff"/></g>
+<line x1="32" y1="218" x2="308" y2="218" stroke="#ffffff14"/>
+<text x="34" y="246" font-family="Cantarell, Inter, sans-serif" font-size="13" font-weight="400" fill="#ffffffe6" text-anchor="start">Fn-lock indicator LED</text>
+<g transform="translate(268,229)"><rect width="40" height="24" rx="12" fill="#3584e4"/><circle cx="28" cy="12" r="9" fill="#ffffff"/></g>
+</g>
+</svg>

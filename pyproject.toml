@@ -1,0 +1,72 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "legioncenter"
+version = "1.0.0"
+description = "A native GTK4/libadwaita control center for Lenovo Legion laptops on Linux: battery conservation, performance profile, fan mode, and 4-zone keyboard RGB."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Ali Elahirad" }]
+maintainers = [{ name = "Ali Elahirad" }]
+keywords = [
+    "lenovo",
+    "legion",
+    "legion-5",
+    "linux",
+    "ubuntu",
+    "gnome",
+    "gtk4",
+    "libadwaita",
+    "rgb",
+    "keyboard",
+    "rgb-keyboard",
+    "ite8295",
+    "ideapad",
+    "acpi",
+    "battery",
+    "conservation-mode",
+    "platform-profile",
+    "fan-control",
+    "fn-lock",
+    "wayland",
+    "hidraw",
+    "control-center",
+    "legion-linux",
+    "laptop",
+    "hardware",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: X11 Applications :: GTK",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: System :: Hardware",
+    "Topic :: System :: Power (UPS)",
+    "Topic :: Utilities",
+]
+
+# Runtime GTK4/libadwaita bindings (python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1)
+# are provided by the system, not PyPI, so they are intentionally not listed here.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Elahirad/LegionCenter"
+Repository = "https://github.com/Elahirad/LegionCenter"
+Issues = "https://github.com/Elahirad/LegionCenter/issues"
+Changelog = "https://github.com/Elahirad/LegionCenter/blob/main/CHANGELOG.md"
+
+[project.scripts]
+legioncenter = "legioncenter.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["legioncenter"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

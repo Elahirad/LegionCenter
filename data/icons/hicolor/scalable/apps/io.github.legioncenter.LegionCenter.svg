@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3a3f"/>
+      <stop offset="1" stop-color="#1b1b1e"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#bg)"/>
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="none" stroke="#000" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Stylised "L" -->
+  <path d="M46 30 h13 v50 h30 v13 H46 Z" fill="#f2f2f5"/>
+  <!-- 4-zone RGB stripe -->
+  <g>
+    <rect x="30" y="100" width="16" height="8" rx="3" fill="#ff3b3b"/>
+    <rect x="49" y="100" width="16" height="8" rx="3" fill="#37d67a"/>
+    <rect x="68" y="100" width="16" height="8" rx="3" fill="#2f88ff"/>
+    <rect x="87" y="100" width="16" height="8" rx="3" fill="#f5c518"/>
+  </g>
+</svg>

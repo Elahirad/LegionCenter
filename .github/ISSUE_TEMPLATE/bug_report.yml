@@ -1,0 +1,36 @@
+name: Bug report
+description: Something isn't working as expected.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Laptop model + BIOS id
+      placeholder: Legion 5 15ARH05H (82B1)
+    validations:
+      required: true
+  - type: input
+    id: kernel
+    attributes:
+      label: Kernel version (`uname -r`)
+    validations:
+      required: true
+  - type: input
+    id: distro
+    attributes:
+      label: Distribution / desktop
+      placeholder: Ubuntu 24.04, GNOME (Wayland)
+  - type: textarea
+    id: logs
+    attributes:
+      label: Terminal output
+      description: Run `python3 -m legioncenter` from a terminal and paste any errors.
+      render: shell

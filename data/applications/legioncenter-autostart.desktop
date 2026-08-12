@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=LegionCenter (RGB restore)
+Comment=Re-apply saved Legion keyboard lighting at login
+Exec=legioncenter --apply-saved
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

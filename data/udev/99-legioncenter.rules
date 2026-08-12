@@ -1,0 +1,23 @@
+# LegionCenter udev rules — grant the desktop user access to Legion controls.
+# Installed to /etc/udev/rules.d/99-legioncenter.rules by install.sh.
+
+# --- RGB keyboard / lighting (ITE controllers) via hidraw -------------------
+# uaccess grants the active seat user an ACL; MODE covers the legioncenter group.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="048d", ATTRS{idProduct}=="c955", MODE="0660", GROUP="legioncenter", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="048d", ATTRS{idProduct}=="c965", MODE="0660", GROUP="legioncenter", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="048d", ATTRS{idProduct}=="c975", MODE="0660", GROUP="legioncenter", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="048d", ATTRS{idProduct}=="c985", MODE="0660", GROUP="legioncenter", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="048d", ATTRS{idProduct}=="c100", MODE="0660", GROUP="legioncenter", TAG+="uaccess"
+
+# --- ideapad_laptop platform attributes -------------------------------------
+# Fires on bind (after the driver probes and creates the attribute files).
+ACTION=="add|change|bind", SUBSYSTEM=="platform", KERNEL=="VPC2004:*", \
+  RUN+="/usr/lib/udev/legioncenter-perms %S%p/conservation_mode %S%p/fan_mode %S%p/fn_lock %S%p/usb_charging %S%p/camera_power"
+
+# --- ACPI platform performance profile (Quiet/Balanced/Performance/Custom) --
+ACTION=="add|change|bind", SUBSYSTEM=="platform-profile", \
+  RUN+="/usr/lib/udev/legioncenter-perms /sys/firmware/acpi/platform_profile"
+
+# --- Fn-lock indicator LED --------------------------------------------------
+ACTION=="add|change", SUBSYSTEM=="leds", KERNEL=="platform::fnlock", \
+  RUN+="/usr/lib/udev/legioncenter-perms %S%p/brightness"

@@ -1,0 +1,65 @@
+name: Device support report
+description: Tell us whether LegionCenter works on your Lenovo Legion model.
+title: "[Device] <model> — <works / partial / broken>"
+labels: ["device-support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing LegionCenter! This helps grow the tested-devices list.
+        All commands below are read-only and safe.
+  - type: input
+    id: model
+    attributes:
+      label: Laptop model
+      description: From `cat /sys/class/dmi/id/product_version`
+      placeholder: Lenovo Legion 5 15ARH05H
+    validations:
+      required: true
+  - type: input
+    id: bios-id
+    attributes:
+      label: BIOS / product id
+      description: From `cat /sys/class/dmi/id/product_name`
+      placeholder: 82B1
+    validations:
+      required: true
+  - type: input
+    id: kernel
+    attributes:
+      label: Kernel version
+      description: From `uname -r`
+      placeholder: 6.8.0-generic
+    validations:
+      required: true
+  - type: input
+    id: distro
+    attributes:
+      label: Distribution / desktop
+      placeholder: Ubuntu 24.04, GNOME (Wayland)
+    validations:
+      required: true
+  - type: checkboxes
+    id: features
+    attributes:
+      label: Which features work?
+      options:
+        - label: Performance mode (Quiet/Balanced/Performance/Custom)
+        - label: Battery conservation mode
+        - label: Fan mode
+        - label: Keyboard RGB (colors)
+        - label: Keyboard RGB (effects — breathing/wave/hue)
+        - label: Fn lock
+        - label: Always-on USB charging
+        - label: Camera power
+        - label: Fn-lock LED
+  - type: textarea
+    id: rgb-controller
+    attributes:
+      label: RGB controller
+      description: Output of `lsusb | grep -i 048d` and the ITE HID names
+      render: shell
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything that didn't work / extra notes

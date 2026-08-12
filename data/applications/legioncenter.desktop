@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=LegionCenter
+GenericName=Legion Control Center
+Comment=Control battery, performance, fan, and RGB on Lenovo Legion laptops
+Exec=legioncenter
+Icon=io.github.legioncenter.LegionCenter
+Terminal=false
+Categories=System;Settings;HardwareSettings;
+Keywords=legion;lenovo;rgb;keyboard;battery;fan;conservation;acpi;
+StartupNotify=true
